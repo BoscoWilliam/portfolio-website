@@ -1,0 +1,15 @@
+{
+  "title": "编辑与画册设计",
+  "slug": "editorial-design",
+  "year": "2025",
+  "category": "Editorial",
+  "summary": "围绕图像节奏和文字层级建立的画册版式，用于展示系列创作或展览内容。",
+  "coverImage": "/uploads/project-editorial.svg",
+  "gallery": ["/uploads/project-editorial.svg", "/uploads/project-digital.svg"],
+  "description": "这个页面可以改成你的画册、海报、摄影集或展览项目。建议写清楚项目背景、你负责的部分、使用媒介，以及成品展示。\n\n如果作品图片很多，可以继续在后台追加详情图。",
+  "featured": true,
+  "externalUrl": "",
+  "client": "示例项目",
+  "services": ["画册设计", "图文编排", "印刷输出"],
+  "tags": ["Layout", "Book", "Typography"]
+}

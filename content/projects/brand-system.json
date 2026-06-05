@@ -1,0 +1,15 @@
+{
+  "title": "品牌视觉系统",
+  "slug": "brand-system",
+  "year": "2026",
+  "category": "Branding",
+  "summary": "一套用于新品牌发布的视觉语言，包括标志延展、色彩、排版和应用场景。",
+  "coverImage": "/uploads/project-brand.svg",
+  "gallery": ["/uploads/project-brand.svg", "/uploads/project-editorial.svg"],
+  "description": "这个项目展示品牌如何从核心概念延展到完整的视觉系统。你可以在后台把这里换成真实项目背景、设计目标、执行过程和最终成果。\n\n详情图支持多张图片，适合展示海报、版式、产品图、空间应用或 UI 截图。",
+  "featured": true,
+  "externalUrl": "",
+  "client": "示例项目",
+  "services": ["视觉识别", "版式设计", "应用延展"],
+  "tags": ["Logo", "Identity", "Print"]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "数字活动视觉",
+  "slug": "digital-campaign",
+  "year": "2024",
+  "category": "Campaign",
+  "summary": "为线上传播设计的一组主视觉、社交媒体延展和活动页面视觉资产。",
+  "coverImage": "/uploads/project-digital.svg",
+  "gallery": ["/uploads/project-digital.svg", "/uploads/project-brand.svg"],
+  "description": "这里适合放线上活动、社交媒体、网页视觉或宣传物料。你可以说明创意方向、视觉策略、适配尺寸和最终传播效果。\n\n后台里的“是否精选”打开后，这个项目就会出现在首页精选区域。",
+  "featured": false,
+  "externalUrl": "",
+  "client": "示例项目",
+  "services": ["主视觉", "社交媒体", "数字物料"],
+  "tags": ["Campaign", "Social", "Digital"]
+}

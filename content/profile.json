@@ -1,0 +1,26 @@
+{
+  "name": "你的名字",
+  "role": "Visual Designer / Creative Portfolio",
+  "headline": "把想法整理成清晰、有质感的视觉作品。",
+  "shortBio": "这里是你的个人作品集首页。你可以在后台修改这段介绍、替换封面图，并把精选项目展示给访客。",
+  "heroImage": "/uploads/hero-cover.svg",
+  "aboutTitle": "关于我",
+  "aboutIntro": "我关注视觉叙事、品牌表达和项目落地。这个区域适合放你的工作方向、擅长领域和创作态度。",
+  "aboutImage": "/uploads/about-portrait.svg",
+  "longBio": "这里可以写更完整的个人介绍。比如你的教育背景、工作经历、擅长的软件、合作方式，以及你希望别人如何理解你的作品。\n\n这段文字保存在后台的个人资料里，不需要改代码。以后你只需要进入 /admin，打开 Profile，就能直接编辑。",
+  "contactTitle": "一起聊聊新的项目",
+  "contactIntro": "如果你正在寻找视觉设计、作品合作或项目支持，可以通过下面的方式联系我。",
+  "email": "hello@example.com",
+  "location": "China",
+  "footerText": "Personal portfolio powered by a custom no-watermark static site.",
+  "socialLinks": [
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/"
+    }
+  ]
+}

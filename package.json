@@ -1,0 +1,25 @@
+{
+  "name": "personal-portfolio-cms",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tinacms dev -c \"next dev\"",
+    "dev:site": "next dev",
+    "build": "tinacms build --skip-cloud-checks && next build",
+    "build:site": "next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.2.7",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "tinacms": "3.9.0"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "2.4.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}
