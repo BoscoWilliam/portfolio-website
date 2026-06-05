@@ -41,6 +41,15 @@ export type Project = {
 };
 
 const contentRoot = path.join(process.cwd(), "content");
+const siteBasePath = (process.env.NEXT_PUBLIC_SITE_BASE_PATH || "").replace(/\/$/, "");
+
+function withBasePath(assetPath: string): string {
+  if (!assetPath || !assetPath.startsWith("/") || /^\/\//.test(assetPath)) {
+    return assetPath;
+  }
+
+  return `${siteBasePath}${assetPath}`;
+}
 
 function readJsonFile<T>(filePath: string): T {
   return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
@@ -58,7 +67,13 @@ function normalizeProject(project: Project, fallbackSlug: string): Project {
 }
 
 export function getProfile(): Profile {
-  return readJsonFile<Profile>(path.join(contentRoot, "profile.json"));
+  const profile = readJsonFile<Profile>(path.join(contentRoot, "profile.json"));
+
+  return {
+    ...profile,
+    heroImage: withBasePath(profile.heroImage),
+    aboutImage: withBasePath(profile.aboutImage)
+  };
 }
 
 export function getProjects(): Project[] {
@@ -73,7 +88,13 @@ export function getProjects(): Project[] {
     .filter((fileName) => fileName.endsWith(".json"))
     .map((fileName) => {
       const fileSlug = fileName.replace(/\.json$/, "");
-      return normalizeProject(readJsonFile<Project>(path.join(projectsDir, fileName)), fileSlug);
+      const project = normalizeProject(readJsonFile<Project>(path.join(projectsDir, fileName)), fileSlug);
+
+      return {
+        ...project,
+        coverImage: withBasePath(project.coverImage),
+        gallery: project.gallery.map(withBasePath)
+      };
     })
     .sort((a, b) => Number(b.year) - Number(a.year) || a.title.localeCompare(b.title, "zh-CN"));
 }

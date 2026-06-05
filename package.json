@@ -6,6 +6,7 @@
     "dev": "tinacms dev -c \"next dev\"",
     "dev:site": "next dev",
     "build": "tinacms build --skip-cloud-checks && next build",
+    "build:edgeone": "NODE_OPTIONS=--max-old-space-size=4096 tinacms build --skip-cloud-checks && next build",
     "build:site": "next build",
     "typecheck": "tsc --noEmit"
   },
